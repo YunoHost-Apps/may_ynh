@@ -7,7 +7,7 @@ name = "May"
 description.en = "Vehicle maintenance and fuel mileage tracker"
 description.fr = "Suivi de l'entretien des véhicules et de la consommation de carburant"
 
-version = "0.54.2~ynh1"
+version = "0.54.4~ynh1"
 
 maintainers = ["ewilly"]
 
@@ -48,8 +48,8 @@ ram.runtime = "50M"
 	[resources.sources]
 
 		[resources.sources.main]
-		url = "https://github.com/dannymcc/may/archive/refs/tags/v0.54.2.tar.gz"
-		sha256 = "5b71308fdcd2d7aeac163d685fd5f2faf6ec4a2780e0faac2a926e07dc589a85"
+		url = "https://github.com/dannymcc/may/archive/refs/tags/v0.54.4.tar.gz"
+		sha256 = "fca7c2c5f6a86232ad41f93f30b9c4347e35aedd9bcbd40ea823f95c548b9690"
 
 		autoupdate.strategy = "latest_github_release"
 
